@@ -1,13 +1,6 @@
 
 # 💫 Hi 👋, I'm Patel Vaibhav 
-
-- 🔭 **I’m currently working on:** working 
-- 🌱 **I’m currently learning:** MCA student 
-- 👯 **I’m looking to collaborate on:** front-end 
-- 🤔 **I’m looking for help with:** html CSS
-- 💬 **Ask me about:** Collaboration, Tech Support
-- 📫 **How to reach me:** pvv1515@gmail.com
-- 😄 **Pronouns:** Patel Vaibhav 
+ 
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/patel-vaibhav-0223a7172) 
